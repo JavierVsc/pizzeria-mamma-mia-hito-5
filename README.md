@@ -1,16 +1,12 @@
-# pizzeria-mamma-mia-hito-4
-Deploy Sitio: https://pizzeria-mamma-mia-hito-4.onrender.com
-
-Repositorio backend:
-https://github.com/JavierVsc/pizzeria-mamma-mia-backend-hito-4
-
-Deploy backend:
-https://pizzeria-mamma-mia-api-hito-4.onrender.com
+# pizzeria-mamma-mia-hito-5
+Deploy Sitio: https://pizzeria-mamma-mia-hito-5.onrender.com
 
 ## Descripción
 
-En este Hito 4, el foco principal fue conectar el sitio web con una API de pizzas.
+En este Hito 5, el foco principal fue implementar navegación con React Router.
 
-Para lograrlo, se utilizó el backend entregado como material de apoyo y se subió como **Web Service** en Render. De esta forma, el sitio puede obtener la información de las pizzas desde la API y mostrarla en pantalla.
+Para lograrlo, se trabajó sobre la base del Hito 4 y se configuraron rutas para las distintas vistas del sitio, como Home, Login, Register, Cart, Profile, Pizza y NotFound.
 
-El frontend también fue desplegado en Render como sitio web.
+Además, se trasladaron las vistas principales a una carpeta `pages` y se modificó el Navbar para navegar usando enlaces de React Router, sin recargar la página.
+
+El sitio sigue conectado a la API de pizzas publicada en Render anteriormente.
